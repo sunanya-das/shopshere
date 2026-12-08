@@ -110,4 +110,7 @@ document.getElementById("cartBtn").addEventListener("click", () => {
 
 // Load API
 getapi();
-
+const log=document.getElementById("Logout")
+log.addEventListener("click",()=>{
+    localStorage.clear("users")
+})
