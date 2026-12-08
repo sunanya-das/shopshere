@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSphere - E-commerce</title>
+    <link rel="stylesheet" href="./Style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Shop<span>Sphere.</span></div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="../authentication/Login.html" class="login-btn">Login</a>
+            <button class="cart-btn" id="cartBtn">🛒 Cart</button>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div>
+            <p class="small-title">WELCOME TO SHOPSPHERE</p>
+            <h1>Discover Your <span>Perfect Style</span></h1>
+            <p class="hero-text">
+                Explore amazing products at the best prices.
+            </p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+
+        <div class="heading">
+            <h1>Our Ecom-Store</h1>
+            <p>Discover amazing products at the best prices.</p>
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+            <button id="searchBtn">Search 🔍</button>
+        </div>
+
+        <!-- Category Navigation -->
+        <div class="categories" id="categories">
+            <button class="category-btn" data-category="all">All</button>
+            <button class="category-btn" data-category="beauty">Beauty</button>
+            <button class="category-btn" data-category="fragrances">Fragrances</button>
+            <button class="category-btn" data-category="furniture">Furniture</button>
+            <button class="category-btn" data-category="groceries">Groceries</button>
+        </div>
+
+        <!-- Products -->
+        <div id="container" class="product-grid"></div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <h2>About ShopSphere</h2>
+        <p>
+            ShopSphere is your destination for discovering quality
+            products at great prices.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 ShopSphere. All Rights Reserved.</p>
+    </footer>
+
+    <script src="./About.js"></script>
+
+</body>
+</html>

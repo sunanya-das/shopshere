@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home Dashboard</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-violet-100 via-purple-50 to-indigo-100">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md px-5 sm:px-8 py-4 flex justify-between items-center">
+
+        <h1 class="text-xl sm:text-2xl font-bold text-violet-700">
+            My Dashboard
+        </h1>
+
+        <button
+            id="log"
+            class="bg-red-500 hover:bg-red-600 text-white px-4 sm:px-6 py-2 rounded-lg font-semibold text-sm transition duration-300 shadow-sm"
+        >
+            Logout
+        </button>
+
+    </nav>
+
+    <!-- Main Content -->
+    <main class="min-h-[85vh] flex items-center justify-center p-4">
+
+        <div class="w-full max-w-2xl bg-white rounded-2xl shadow-2xl p-6 sm:p-10 text-center">
+
+            <!-- Welcome Icon -->
+            <div class="w-20 h-20 mx-auto bg-violet-100 rounded-full flex items-center justify-center mb-6">
+
+                <span class="text-4xl">👋</span>
+
+            </div>
+
+            <!-- Welcome Message -->
+            <h2 class="text-2xl sm:text-4xl font-bold text-gray-800 mb-3">
+
+                Welcome Back!
+
+            </h2>
+
+            <p class="text-gray-500 text-sm sm:text-base mb-6">
+
+                You have successfully logged in to your account.
+
+            </p>
+
+            <!-- User Name -->
+            <div class="bg-violet-50 border border-violet-100 rounded-xl p-5 sm:p-6">
+
+                <p class="text-gray-600 text-sm sm:text-base mb-2">
+                    Your Account
+                </p>
+
+                <h3 class="text-xl sm:text-2xl font-bold text-violet-700 break-words">
+
+                    User Name: <span id="name"></span>
+
+                </h3>
+
+            </div>
+
+            <!-- Status -->
+            <div class="mt-6 inline-flex items-center gap-2 bg-green-50 text-green-700 px-4 py-2 rounded-full text-sm font-semibold">
+
+                <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+
+                Account Active
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="./Home.js"></script>
+
+</body>
+</html>
