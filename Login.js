@@ -25,7 +25,7 @@ button.addEventListener("click",(e)=>{
     if(user){
         alert("Login Successfully")
         localStorage.setItem("loggedInUser", JSON.stringify(user))
-        window.location.href="./Ecoomerce./index.html"
+        window.location.href="./Ecoomerce/index.html"
     }else{
         return alert("Login Faild")
     }
